@@ -24,7 +24,7 @@ on:
       target_repo:
         description: "Target GitHub repository (owner/name)"
         required: false
-        default: "pbruzaca-qa/hesperia-energy-trading"
+        default: "pbruzaca-qa/hesperis-grid"
         type: string
       issue_or_pr_number:
         description: "Issue or PR number to inspect (and comment on, if selected)"
@@ -143,7 +143,7 @@ jobs:
               headers = {
                   "Accept": "application/vnd.github+json",
                   "X-GitHub-Api-Version": "2022-11-28",
-                  "User-Agent": "hermes-hesperia-collaborator",
+                  "User-Agent": "hermes-hesgrid-collaborator",
               }
               if gh_token:
                   headers["Authorization"] = f"Bearer {gh_token}"

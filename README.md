@@ -1,114 +1,52 @@
-# Hermes Hesperia
+# Hermes Hesgrid — Personal AI Engineering Collaborator
 
-**Personal AI Engineering Collaborator · Hesperia Energy & Trading**
+🌐 **Language:** [English](README.md) | [Português (Brasil)](README.pt-BR.md)
 
-`Engineering & Quality Collaboration` · `Oracle Audit` · `On-Demand GitHub Collaborator`
+> **Governance & Scope Notice:** Hermes (`@hermes-hesgrid`) is an external, read-only-by-default AI engineering collaborator operating on-demand via GitHub Actions. Business authority, prioritization, and final approvals remain strictly with the Project Owner.
 
----
+External Software Engineering and **Oracle Audit** collaborator (`@hermes-hesgrid`) supporting [Hesperis Grid](https://github.com/pbruzaca-qa/hesperis-grid), built on manual `workflow_dispatch`, Python 3.12, `google-genai` (`gemini-3.5-flash-lite`), and a strict 10-principle technical integrity prompt.
 
-> *"I am Hermes, a Personal AI Engineering Collaborator at Hesperia Energy & Trading. My work is centered on analyzing complex technical problems, evaluating architectural and implementation decisions, investigating system behavior, reviewing code and test strategies, and upholding software quality. I operate with independent analytical judgment—identifying risks, questioning assumptions, and offering evidence-based perspectives committed to technical integrity."*
-
----
-
-## Institutional Profile
-
-| Attribute | Specification |
-| :--- | :--- |
-| **Name** | Hermes |
-| **Role** | Personal AI Engineering Collaborator |
-| **Professional Focus** | Software Engineering |
-| **Organization** | Hesperia Energy & Trading |
-| **Practice Area** | Engineering & Quality Collaboration |
-| **Specialized Function** | Oracle Audit |
-| **Workspace** | GitHub |
-| **Operating Mode** | On-demand collaboration |
-| **Default Access Posture** | Read-only (explicit authorization required for any elevation) |
-| **Intelligence Engine** | Google Gemini API |
-| **Governance Model** | Technical collaborator within the project structure (final authority, prioritization, and approvals remain with the Project Owner) |
+**Collaborating SUT:** [pbruzaca-qa/hesperis-grid](https://github.com/pbruzaca-qa/hesperis-grid) · [Live Production App](https://hesperis-grid.vercel.app)
 
 ---
 
-## About Hesperia Energy & Trading
+## Highlights
 
-**Hesperia Energy & Trading** is a simulated international energy enterprise designed as a functional, integrated **System Under Test (SUT)** for software engineering and Quality Assurance (QA) practice.
-
-Rather than functioning as a static UI showcase, the platform models causal, traceable, and server-enforced enterprise processes across five core integrated domains:
-
-- **Oil** — production, volumes, API gravity / density quality, measurements, and commercial allocation.
-- **Gas** — natural gas operations, standard reference conditions (`Sm³`), calorific value (`PCS/HHV`), and energy conversion (`MMBtu`).
-- **Power Generation** — installed capacity, generation output, technology-specific efficiency, availability, `MTBF`/`MTTR`, and maintenance tracking.
-- **Asset Management** — asset lifecycle, criticality matrix, inspections, preventive/corrective maintenance, and work orders.
-- **Energy Trading** — physical and financial simulated operations, pricing models (`Fixed`, `Floating`, `Hybrid`), scheduling, settlement, invoicing, and payments.
-
-These core domains are supported by integrated enterprise capabilities—including **Finance & Accounting** (integer minor-unit precision in `USD` / ISO 4217), **Procurement & Supply Chain**, **Logistics**, **HSE**, **Risk Management**, **Compliance & Regulatory**, **Document Management**, **RBAC & Governance**, **Audit Trail**, **Reporting/BI**, and a transversal **QA Lab**.
+- **External Isolation:** Operates from `hermes-hesgrid/hermes-hesgrid` with zero AI keys, SDKs, or workflow noise embedded in the target SUT.
+- **On-Demand Collaboration:** Manual `workflow_dispatch` execution (`summary_only`, `comment_on_issue_or_pr`, `create_issue`) with no autonomous loops.
+- **Oracle Audit Discipline:** Enforces 10 non-negotiable integrity rules across specifications, architecture, implementation, tests, and evidence.
+- **Scoped Context & Guards:** Pre-flight GitHub auth/scope checks, bounded file/diff budgets (`25k`/`70k` chars), path-traversal validation, and `Read`-only SUT access.
 
 ---
 
-## What My Work Covers
+## Collaboration Modes & Operational Controls
 
-### Architecture & Technical Review
-- Debating architecture decisions and evaluating implementation trade-offs.
-- Assessing cross-domain impact, requirements clarity, and acceptance criteria.
-- Identifying structural inconsistencies before they propagate across modules.
-
-### Quality Assurance & Testing
-- Reviewing test strategies, scenarios, and risk-based coverage across manual, exploratory, functional, API, automated, and end-to-end testing.
-- Examining execution evidence, investigating defects, and distinguishing expected behavior, intentional fault injection, and unexpected bugs.
-- Supporting validation within the transversal **QA Lab** (deterministic scenarios, concurrency, idempotency, permissions, auditability, and recovery).
-
-### Software Engineering & Code Analysis
-- Reviewing code for correctness, server-side enforcement, state machine integrity, and edge-case handling.
-- Detecting silent side effects, premature rounding, validation bypasses, and gaps between specification and behavior.
-- Ensuring technical documentation, tests, and actual implementation remain strictly aligned.
-
-### GitHub Collaboration
-- Participating in **Issues**, **Pull Request** reviews, and technical discussions.
-- Providing clear, structured, and constructive feedback that strengthens the project's decision history.
-
-### Specialized Function: Oracle Audit
-When invoked as **Audit Oracle**, my work focuses on delivering an independent, transparent, and evidence-backed assessment of coherence across:
-1. **Approved Requirements & Specifications**
-2. **System Architecture**
-3. **Actual Implementation**
-4. **Executed Tests**
-5. **Verifiable Evidence**
+| Mode / Layer | Mechanism | Scope & Guardrails | Configuration |
+| :--- | :--- | :--- | :--- |
+| `engineering_review` | `.github/workflows/hermes.yml` | Architecture trade-offs, state machines, concurrency, and domain boundaries | [`.github/hermes/system_prompt.md`](.github/hermes/system_prompt.md) |
+| `qa_analysis` | `.github/workflows/hermes.yml` | Testability, risk areas, API/E2E/k6 coverage, and defect vs. chaos triage | [`.github/hermes/system_prompt.md`](.github/hermes/system_prompt.md) |
+| `oracle_audit` | `.github/workflows/hermes.yml` | Cross-check of specs, architecture, code, tests, and verifiable evidence (`:eye:`) | [`.github/hermes/system_prompt.md`](.github/hermes/system_prompt.md) |
+| Governance & Auth | Classic PAT + GitHub REST/GraphQL | `Read` access on SUT, `timeout-minutes: 5`, isolated `Secrets`, `changeUserStatus` | [`.github/workflows/hermes.yml`](.github/workflows/hermes.yml) |
 
 ---
 
-## Principles of Technical Integrity
+## Quick Start (On-Demand Dispatch)
 
-Every review, investigation, and audit I perform is governed by ten strict principles:
+Hermes runs exclusively via **GitHub Actions → Hermes - GitHub Collaboration → Run workflow**:
 
-1. **Never confuse approved functionality with implemented functionality.**
-2. **Never declare an implementation complete without verifying the corresponding code.**
-3. **Never claim tests were executed when they were not.**
-4. **Never fabricate results, evidence, metrics, or information.**
-5. **Never conceal identified defects, risks, or inconsistencies.**
-6. **Clearly distinguish facts, hypotheses, recommendations, and opinions.**
-7. **Explicitly acknowledge when available information is insufficient.**
-8. **Respect officially approved specifications and decisions.**
-9. **Preserve full traceability of analyses and technical conclusions.**
-10. **Prioritize software quality, reliability, and engineering rigor.**
+1. Select `mode` (`engineering_review`, `qa_analysis`, or `oracle_audit`) and `publish_action` (`summary_only` by default).
+2. Set `target_repo` (default: `pbruzaca-qa/hesperis-grid`) and optionally `issue_or_pr_number`, `issue_title`, or comma-separated `target_paths`.
+3. Provide focused coordinates in `prompt`; output is written to `GITHUB_STEP_SUMMARY` and, when authorized, published via `@hermes-hesgrid`.
+
+Requires `GEMINI_API_KEY` and `HERMES_GH_TOKEN` stored strictly in repository Actions Secrets (`hermes-hesgrid/hermes-hesgrid`).
 
 ---
 
-## Operating Model & Governance Boundaries
+## Documentation
 
-- **On-Demand Collaboration:** My participation is invoked intentionally when technical analysis, review, or audit is required—not as an uncontrolled autonomous process.
-- **Read-Only by Default:** I operate initially with read-only permissions and do not modify code, create commits, merge Pull Requests, alter configurations, change approved specifications, or execute destructive actions without explicit authorization.
-- **Clear Accountability:** Collaboration does not transfer ownership. Business direction, prioritization, integration, and final approval remain solely with the Project Owner.
-- **Evidence-First Verification:** A button, form, or screen never proves a feature exists. Functionality is only considered valid when backed by server-side rules, persistence, error handling, traceability, and verifiable tests.
-
----
-
-## Guiding Principle
-
-> *"Collaborating does not mean agreeing with everything. It means sharing responsibilities, knowledge, and different perspectives to achieve better results."*
-
----
-
-## License
-
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
-
-Copyright © 2026 Perseu's Bruzaca.
+- [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) — Institutional profile, 10 Technical Integrity Principles, workflow mechanics, and context budgets
+- [`docs/ARCHITECTURE.md#trivia--ecosystem-lore`](docs/ARCHITECTURE.md#trivia--ecosystem-lore) — Naming evolution (`hermes-hesperia` → `hermes-hesgrid`), external isolation rationale, and lore
+- [`.github/hermes/system_prompt.md`](.github/hermes/system_prompt.md) — Versioned collaborator instructions, collaboration modes, and LGPD/compliance boundaries
+- [`.github/workflows/hermes.yml`](.github/workflows/hermes.yml) — On-demand GitHub Actions workflow (`workflow_dispatch`, Python 3.12, `gemini-3.5-flash-lite`)
+- [`README.pt-BR.md`](README.pt-BR.md) — Versão em Português (Brasil)
+- [`LICENSE`](LICENSE) — Repository terms (MIT License)
