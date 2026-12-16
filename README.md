@@ -6,7 +6,7 @@
 
 External Software Engineering and **Oracle Audit** collaborator (`@hermes-hesgrid`) supporting [Hesperis Grid](https://github.com/pbruzaca-qa/hesperis-grid), built on manual `workflow_dispatch`, Python 3.12, `google-genai` (`gemini-3.5-flash-lite`), and a strict 10-principle technical integrity prompt.
 
-**Collaborating SUT:** [pbruzaca-qa/hesperis-grid](https://github.com/pbruzaca-qa/hesperis-grid) · [Live Production App](https://hesperis-grid.vercel.app)
+**Collaborating Project:** [pbruzaca-qa/hesperis-grid](https://github.com/pbruzaca-qa/hesperis-grid) · [Live Production App](https://hesperis-grid.vercel.app)
 
 ---
 
