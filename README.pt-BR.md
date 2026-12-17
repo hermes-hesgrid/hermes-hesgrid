@@ -7,7 +7,8 @@
 Colaborador externo de **Engineering Review**, **QA Analysis** e **Oracle Audit** (`@hermes-hesgrid`) atuando junto ao [Hesperis Grid](https://github.com/pbruzaca-qa/hesperis-grid), estruturado com `workflow_dispatch` manual, Python 3.12, `google-genai` (`gemini-3.5-flash-lite`) e um prompt de 10 princípios inegociáveis de integridade técnica.
 
 **Projeto Colaborado:** [pbruzaca-qa/hesperis-grid](https://github.com/pbruzaca-qa/hesperis-grid) · [Aplicação em Produção](https://hesperis-grid.vercel.app)  
-**Vitrine Oficial:** [hermes-hesgrid.vercel.app](https://hermes-hesgrid.vercel.app) · [Suítes de QA e Auditoria](https://github.com/pbruzaca-qa/hermes-hesgrid)
+**Vitrine Oficial:** [hermes-hesgrid.vercel.app](https://hermes-hesgrid.vercel.app) · [Suítes de QA e Auditoria](https://github.com/pbruzaca-qa/hermes-hesgrid)  
+**Project Owner & Mantenedor:** [@pbruzaca-qa](https://github.com/pbruzaca-qa)
 
 ---
 
